@@ -1,6 +1,6 @@
 #!/bin/sh
 
-if [ -x `which git` ]; then
+if command -v git >/dev/null 2>&1; then
 	. ~/.bashrc.d/git-completion.sh
 	. ~/.bashrc.d/git-shortcuts.sh
 fi
