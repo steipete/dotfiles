@@ -37,7 +37,7 @@ function st {
 	fi
 }
 
-if [ -x `which colordiff` ]; then
+if command -v colordiff >/dev/null 2>&1; then
 	alias diff=colordiff
 	function cvsdiff () { cvs diff $@ | colordiff; }
 	function svndiff () { svn diff $@ | colordiff; }
