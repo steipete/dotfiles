@@ -22,7 +22,11 @@ alias gp='git push'
 alias gpp='git pull; git push'
 
 function gco {
-	git checkout "$@"
+	if [ $# -eq 0 ]; then
+		git checkout master
+	else
+		git checkout "$@"
+	fi
 }
 
 function st {
